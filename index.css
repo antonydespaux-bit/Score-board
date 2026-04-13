@@ -1,0 +1,44 @@
+body {
+    margin: 0;
+    text-align: center;
+    background-color: #1B244A; /* Un bleu foncé type NBA ? */
+    color: white;
+    font-family: 'Verdana', sans-serif;
+}
+
+.container {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 30px;
+}
+
+.score-box {
+    background-color: black;
+    color: #F94F6D; /* Un beau rouge/rose fluo */
+    font-size: 50px;
+    width: 100px;
+    height: 120px;
+    margin: 10px auto; /* Centre le carré dans la colonne */
+    border-radius: 5px;
+    
+    /* Pour centrer le chiffre à l'intérieur */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+button {
+    background: white;
+    border: 2px solid #9AABD8;
+    color: #9AABD8;
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+.start-btn{
+    margin-top: 20px;
+    margin-bottom: 100px;
+}
+#timer-el{
+    margin-top: 20px;
+}

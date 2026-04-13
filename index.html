@@ -1,0 +1,27 @@
+<html>
+    <head>
+        <link rel="stylesheet" href="index.css">
+    </head>
+    <body>
+        <div class="container">
+            <div class="team">
+                <h3>HOME</h3>
+                <div id="home-score" class="score-box">0</div>
+                <button onclick="add1H()">+ 1</button>
+                <button onclick="add2H()">+ 2</button>
+                <button onclick="add3H()">+ 3</button>
+            </div>
+            <div class="team">
+                <h3>GUEST</h3>
+                <div id="guest-score" class="score-box">0</div>
+                <button onclick="add1G()">+ 1</button>
+                <button onclick="add2G()">+ 2</button>
+                <button onclick="add3G()">+ 3</button>
+            </div>
+        </div>
+            <div id="timer-el">02:00</div>
+                <button class="start-btn" onclick="startTimer()">START</button>
+            </div>
+        <script src="index.js"></script>
+    </body>
+</html> 
